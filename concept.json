@@ -2,7 +2,7 @@
   "slug": "crosschain-proof-page",
   "name": "Crosschain Proof Page",
   "kind": "evm",
-  "description": "Create one portable proof page linking Solana signatures and EVM transaction hashes.",
+  "description": "Static browser tool that turns chainId, creator and message lines into a SHA-256 hashed JSON record with the text as 0x hex, plus a byte meter against Solana's 4,096-byte v1 limit. It does not verify signatures or EVM transactions. Runs locally.",
   "chain": "EVM + Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

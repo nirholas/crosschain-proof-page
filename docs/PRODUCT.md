@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Create one portable proof page linking Solana signatures and EVM transaction hashes.
+Turn `key=value` lines into a hashed JSON record with the text as `0x` hex, and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not look up or verify Solana signatures or EVM transaction hashes.
 
 ## User flow
 

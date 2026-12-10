@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "crosschain-proof-page"
-abstract: "Create one portable proof page linking Solana signatures and EVM transaction hashes."
+abstract: "Static browser tool that turns chainId, creator and message lines into a SHA-256 hashed JSON record with the text as 0x hex, plus a byte meter against Solana's 4,096-byte v1 limit. It does not verify signatures or EVM transactions. Runs locally."
 repository-code: "https://github.com/nirholas/crosschain-proof-page"
-url: "https://three.ws"
+url: "https://nirholas.github.io/crosschain-proof-page/"
 authors:
   - name: three.ws
     website: "https://three.ws"
